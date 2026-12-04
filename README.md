@@ -20,6 +20,7 @@
 qtgame-war/
 ├── index.html                  孟良崮·六纵兵棋推演（单文件，零外部依赖）
 ├── assets/                     素材（作战态势示意图、史料）
+├── docs/                       玩家反馈整合（供下一轮迭代取用）
 ├── .github/workflows/          deploy-site.yml（push main 发布站点）
 ├── STATUS.md                   现状与差距
 ├── CONTRIBUTING.md             工作流程与文档规范
@@ -36,6 +37,7 @@ qtgame-war/
 |------|------|
 | 创始人档案仓 `qtgame-war/` 分区 | 现行设计的唯一来源（核心机制、架构约束、分层结构） |
 | [STATUS.md](STATUS.md) | 已实现 / 未实现 / 差距 |
+| [docs/feedback.md](docs/feedback.md) | 玩家反馈整合（issue #1–#4）与迭代候选 |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 层级判断、重构红线、提交与文档规范 |
 | [AGENTS.md](AGENTS.md) | AI 协作原则与技术约束 |
 
